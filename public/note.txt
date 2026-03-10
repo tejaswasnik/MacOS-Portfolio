@@ -1,0 +1,149 @@
+/**
+ * @file: tejas.profile.ts
+ * @author: Tejas Wasnik
+ * @summary: Full-Stack Developer | React • Python • Problem Solving
+ */
+
+// --------------------------------------------------
+// 1. CORE SKILLS & TECH STACK
+// --------------------------------------------------
+
+const TECH_STACK = {
+  frontend: [
+    "HTML5",        // 95%
+    "CSS3",         // 90%
+    "JavaScript",   // 85%
+    "React.js",     // 80%
+    "GSAP",         // 70%
+  ],
+
+  backend: [
+    "Python",       // 75%
+    "Flask",        // 70%
+    "Django",       // Learning
+    "Node.js",      // Basic
+  ],
+
+  programming: [
+    "C",            // Strong foundation
+    "C++",          // Learning
+    "Data Structures & Algorithms"
+  ],
+
+  tools: [
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Linux"
+  ]
+};
+
+
+// --------------------------------------------------
+// 2. PROJECT EXPERIENCE
+// --------------------------------------------------
+
+class DeveloperJourney {
+
+  /** 
+   * PROJECT
+   * @year 2025
+   */
+  public async Farmers_Disease_Diagnostic_Portal() {
+
+    const stack = ["React", "Python", "Flask", "Machine Learning"];
+    
+    const goal = "AI-based system to detect crop diseases and help farmers";
+    
+    const features = [
+      "Image-based disease detection",
+      "Farmer reporting portal",
+      "Web dashboard for monitoring",
+    ];
+
+    return { stack, goal, features };
+  }
+
+  /** 
+   * PROJECT
+   * @year 2025
+   */
+  public TrustTrade_Platform() {
+
+    const stack = ["React", "Python Backend"];
+    
+    const architecture = "Migrated from Firebase to Python backend";
+
+    const purpose = "Secure platform for trusted product exchange";
+
+    return { stack, architecture, purpose };
+  }
+
+  /** 
+   * PROJECT
+   * @year 2024
+   */
+  public FitNation_Website() {
+
+    this.type = "Gym Website";
+    this.focus = "UI Design + Responsive Layout";
+
+    // Features:
+    // Membership plans
+    // Gym schedule
+    // Clean modern landing page
+  }
+}
+
+
+// --------------------------------------------------
+// 3. EDUCATION
+// --------------------------------------------------
+
+const education = {
+  college: "KK Wagh College of Engineering Education and Research",
+  degree: "Bachelor's Degree in Artificial Intelligence and Data Science",
+  status: "Currently Pursuing"
+};
+
+
+// --------------------------------------------------
+// 4. CURRENT FOCUS
+// --------------------------------------------------
+
+const learning = [
+  "Data Structures",
+  "AIML",
+  "Backend Development",
+  "Building Full-Stack Applications"
+];
+
+
+// --------------------------------------------------
+// 5. PERSONAL OBJECTIVE
+// --------------------------------------------------
+
+const mission = `
+Build scalable web applications, master DSA,
+and secure a high-impact software engineering role.
+`;
+
+export default new DeveloperJourney();
+
+
+/*
+-----------------------------------------
+TERMINAL OUTPUT
+-----------------------------------------
+
+$ tejas --status
+
+> Role: Student Developer
+> Focus: Full Stack Development + DSA
+> Learning: C++, Backend Architecture
+> Location: India
+> Status: Building Projects & Improving Skills
+
+> Loading Portfolio... [██████████] 100%
+> Ready.
+*/

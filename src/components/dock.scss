@@ -1,0 +1,25 @@
+.dock {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 18px;
+  padding: 12px 20px;
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+}
+
+.icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.icon img {
+  width: 100%;
+  pointer-events: none;
+}

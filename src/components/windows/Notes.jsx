@@ -1,0 +1,25 @@
+import React, { useEffect, useState } from "react";
+import Markdown from "react-markdown";
+import MacWindow from "../windows/MacWindow";
+import "../windows/Notes.scss";
+import SyntaxHighlighter from 'react-syntax-highlighter';
+import { atelierDuneDark } from 'react-syntax-highlighter/dist/esm/styles/hljs';
+
+const Notes = ({ windowState, setWindowState,windowName }) => {
+  const [markdown, setMarkdown] = useState(null);
+  useEffect(() => {
+    fetch("/note.txt")
+      .then((res) => res.text())
+      .then((text) => setMarkdown(text))
+      .catch((err) => console.error("Error fetching notes:", err));
+  }, []);
+  return (
+    <MacWindow windowName={windowName} setWindowState={setWindowState} width="40vw" height="40vw"x={500} y={50}>
+      <div className="note-window">
+        {markdown ? <SyntaxHighlighter language="typescript" style={atelierDuneDark}>{markdown}</SyntaxHighlighter> : <p>Loading...</p>}
+      </div>
+    </MacWindow>
+  );
+};
+
+export default Notes;

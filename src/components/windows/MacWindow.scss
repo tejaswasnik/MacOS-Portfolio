@@ -1,0 +1,45 @@
+.window {
+  background-color: black;
+  border-radius: 1rem;
+  height: 100%;
+  overflow: hidden;
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  .window-nav {
+    background-color: #373739;
+    padding: 0.25rem;
+    border-radius: 1rem 1rem 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fff;
+    font-weight: 500;
+    .dots {
+      display: flex;
+      gap: 5px;
+      padding: 0.5rem;
+      .dot {
+        height: 15px;
+        width: 15px;
+        border-radius: 50%;
+        background-color: white;
+        cursor: pointer;
+      }
+      .red {
+        background-color: #ff5951;
+      }
+      .yellow {
+        background-color: #f9bd4b;
+      }
+      .green {
+        background-color: #1edb2f;
+      }
+    }
+  }
+  .main-content {
+    height: 90%;
+    width: 100%;
+    overflow: auto;
+  }
+}

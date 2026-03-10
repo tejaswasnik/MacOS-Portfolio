@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6",
+    "title": "Developer Portfolio Website",
+    "description": "A modern developer portfolio built with React showcasing projects, skills, and contact information.",
+    "tags": ["React", "CSS", "JavaScript"],
+    "repolink": "https://github.com/adrianhajdin/portfolio",
+    "demolink": "https://adrianhajdin.com/"
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b",
+    "title": "Task Manager Application",
+    "description": "A full-stack task management application with authentication and CRUD operations.",
+    "tags": ["Node.js", "Express", "MongoDB"],
+    "repolink": "https://github.com/coding-to-music/nodejs-task-manager",
+    "demolink": "https://task-manager-coding-to-music.herokuapp.com/"
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b",
+    "title": "Weather Dashboard",
+    "description": "A web app that fetches weather data from the OpenWeather API and displays real-time forecasts.",
+    "tags": ["HTML", "CSS", "API"],
+    "repolink": "https://github.com/udacity/weather-journal-app",
+    "demolink": "https://udacity.github.io/weather-journal-app/"
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1556155092-490a1ba16284",
+    "title": "Realtime Chat Application",
+    "description": "A realtime chat application built using React, Node.js, Express, and Socket.io.",
+    "tags": ["React", "Socket.io", "Node.js"],
+    "repolink": "https://github.com/adrianhajdin/project_chat_application",
+    "demolink": "https://chat-app-socketio.netlify.app/"
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d",
+    "title": "MERN E-commerce Store",
+    "description": "A full-stack e-commerce application with product listings, cart, and Stripe payment integration.",
+    "tags": ["MongoDB", "Express", "React", "Node.js"],
+    "repolink": "https://github.com/basir/mern-amazona",
+    "demolink": "https://amazona-basir.herokuapp.com/"
+  }
+]
